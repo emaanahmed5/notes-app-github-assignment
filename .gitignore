@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+*.log
+
+# Node (if used later)
+node_modules/
+
+# Environment files
+.env
+.env.local
